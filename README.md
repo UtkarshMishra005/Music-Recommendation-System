@@ -10,7 +10,6 @@ So, **Recommendation Systems work the same way, they are nothing but data filter
 
 Now, let us understand Why do we need Recommendation Systems and in the later part we will look at How Recommender Systems actually work?
 
-![](https://i.imgur.com/DlXYzzg.jpg)
 
 
 
